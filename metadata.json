@@ -1,0 +1,6 @@
+{
+  "name": "DashX Pro",
+  "description": "Professional universal digital dashboard & OBD2 scanner for Android, with real-time RPM/telemetry gauges, custom instrument clusters (BMW M, Audi Virtual Cockpit, Porsche, AMG, Tesla), DTC code scanners, and a smart AI maintenance diagnostics assistant.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
